@@ -1,0 +1,41 @@
+2026-02-27 16:28:49,844 - INFO - 🚀 启动MCP服务器: /app/auto-mcp-upload/.venv/bin/ras-commander-mcp 
+2026-02-27 16:28:51,847 - INFO - ✅ MCP服务器启动成功
+2026-02-27 16:28:51,847 - INFO - 📤 发送请求: initialize
+2026-02-27 16:28:52,418 - INFO - 📥 收到响应: 1
+2026-02-27 16:28:52,418 - INFO - 📤 发送请求: notifications/initialized
+2026-02-27 16:29:22,448 - ERROR - ❌ 请求超时 (30秒)
+2026-02-27 16:29:22,448 - INFO - ✅ 初始化成功
+2026-02-27 16:29:22,448 - INFO - 📤 发送请求: tools/list
+2026-02-27 16:29:22,451 - INFO - 📥 收到响应: 2
+2026-02-27 16:29:22,451 - INFO - 🛠️  成功获取到 6 个工具:
+2026-02-27 16:29:22,451 - INFO -    1. hecras_project_summary
+2026-02-27 16:29:22,451 - INFO -       描述: Get comprehensive or selective HEC-RAS project information. Built on the ras-commander library (https://github.com/gpt-cmdr/ras-commander) for advanced HEC-RAS automation.
+2026-02-27 16:29:22,451 - INFO -       参数: ['project_path', 'show_rasprj', 'show_plan_df', 'show_geom_df', 'show_flow_df', 'show_unsteady_df', 'show_boundaries', 'show_rasmap', 'showmore']
+2026-02-27 16:29:22,451 - INFO - 
+2026-02-27 16:29:22,451 - INFO -    2. read_plan_description
+2026-02-27 16:29:22,451 - INFO -       描述: Read the multi-line description block from a HEC-RAS plan file. Part of the RAS Commander MCP suite by CLB Engineering Corporation.
+2026-02-27 16:29:22,451 - INFO -       参数: ['project_path', 'plan_number']
+2026-02-27 16:29:22,451 - INFO - 
+2026-02-27 16:29:22,451 - INFO -    3. get_plan_results_summary
+2026-02-27 16:29:22,451 - INFO -       描述: Get comprehensive results summary from a HEC-RAS plan including unsteady info, volume accounting, and runtime data. Powered by ras-commander library.
+2026-02-27 16:29:22,451 - INFO -       参数: ['project_path', 'plan_number']
+2026-02-27 16:29:22,451 - INFO - 
+2026-02-27 16:29:22,451 - INFO -    4. get_hdf_structure
+2026-02-27 16:29:22,451 - INFO -       描述: Explore the structure of a HEC-RAS HDF file. CAUTION: Use on 3rd level data structures or deeper to avoid output truncation. Part of RAS Commander MCP by CLB Engineering.
+2026-02-27 16:29:22,451 - INFO -       参数: ['hdf_path', 'group_path', 'paths_only']
+2026-02-27 16:29:22,451 - INFO - 
+2026-02-27 16:29:22,451 - INFO -    5. get_projection_info
+2026-02-27 16:29:22,451 - INFO -       描述: Get spatial projection information (WKT string) from a HEC-RAS HDF file. Built with ras-commander for advanced geospatial capabilities.
+2026-02-27 16:29:22,451 - INFO -       参数: ['hdf_path']
+2026-02-27 16:29:22,451 - INFO - 
+2026-02-27 16:29:22,451 - INFO -    6. get_compute_messages
+2026-02-27 16:29:22,451 - INFO -       描述: Get computation messages and performance metrics from a HEC-RAS plan. RAS Commander MCP - professional H&H automation by CLB Engineering Corporation.
+2026-02-27 16:29:22,451 - INFO -       参数: ['project_path', 'plan_number']
+2026-02-27 16:29:22,452 - INFO - 
+2026-02-27 16:29:22,452 - INFO - 🎉 所有测试通过！
+2026-02-27 16:29:22,477 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools
+[2026-02-27 16:29:24] [✅] 步骤3 - 本地测试: 成功构建并测试，发现6个工具

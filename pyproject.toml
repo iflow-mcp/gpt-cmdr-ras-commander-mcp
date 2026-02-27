@@ -1,5 +1,5 @@
 [project]
-name = "ras-commander-mcp"
+name = "iflow-mcp_gpt-cmdr-ras-commander-mcp"
 version = "0.1.0"
 description = "MCP server for HEC-RAS project interaction via ras-commander"
 readme = "README.md"
@@ -20,7 +20,7 @@ Repository = "https://github.com/gpt-cmdr/ras-commander-mcp.git"
 "Company" = "https://clbengineering.com/"
 
 [project.scripts]
-ras-commander-mcp = "server:run"
+ras-commander-mcp = "iflow_mcp_gpt_cmdr_ras_commander_mcp.server:run"
 
 [build-system]
 requires = ["hatchling"]
@@ -33,4 +33,4 @@ dev-dependencies = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["."]
+packages = ["iflow_mcp_gpt_cmdr_ras_commander_mcp"]
